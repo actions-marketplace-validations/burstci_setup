@@ -4,7 +4,8 @@
 
 [English](README.md) | 日本語
 
-[burstci](https://github.com/burstci/burstci) の記録を GitHub Actions のキャッシュに置く action です。
+[burstci](https://github.com/burstci/burstci) は、変更に関係するテストだけを流す Vitest・Jest・Playwright・bun test のプラグインです。
+この action は burstci の記録を GitHub Actions のキャッシュに置き、PR で使えるようにします。
 テストを流す手順の前に 1 行足します。
 
 ```yaml
