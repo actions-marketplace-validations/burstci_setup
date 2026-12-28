@@ -1,5 +1,8 @@
 name: burstci setup
-description: "Keep burstci test-selection records in the GitHub Actions cache (PRs start from the main record and keep their own)"
+description: "Cache burstci records so pull requests run only the tests they affect (Vitest, Jest, Playwright, bun test)"
+branding:
+  icon: fast-forward
+  color: black
 inputs:
   mode:
     description: "select or all. Empty decides by the event: select on pull_request and merge_group, all otherwise"

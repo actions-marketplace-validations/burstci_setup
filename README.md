@@ -4,7 +4,8 @@
 
 English | [日本語](README.ja.md)
 
-An action that keeps [burstci](https://github.com/burstci/burstci) records in the GitHub Actions cache.
+[burstci](https://github.com/burstci/burstci) is a plugin for Vitest, Jest, Playwright, and bun test that runs only the tests affected by your change.
+This action keeps its records in the GitHub Actions cache, so pull requests can use them.
 Add one line before the step that runs your tests.
 
 ```yaml
